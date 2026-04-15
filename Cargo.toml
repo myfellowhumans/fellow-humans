@@ -1,0 +1,30 @@
+[package]
+name = "fellow-humans"
+version = "0.1.0"
+description = "Compose human-style LLM system prompts from modular writing dimensions"
+edition = "2024"
+license = "Apache-2.0"
+readme = "README.md"
+homepage = "https://github.com/myfellowhumans/fellow-humans"
+documentation = "https://github.com/myfellowhumans/fellow-humans/blob/main/docs/reference.md"
+repository = "https://github.com/myfellowhumans/fellow-humans"
+keywords = ["llm", "prompt", "writing", "cli", "style"]
+categories = ["command-line-utilities", "text-processing"]
+include = [
+    "/Cargo.toml",
+    "/Cargo.lock",
+    "/README.md",
+    "/TRADEMARKS.md",
+    "/LICENSE",
+    "/LICENSE-APACHE",
+    "/src/**",
+    "/prompt/modules/**",
+]
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env"] }
+include_dir = "0.7"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"

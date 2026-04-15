@@ -1,0 +1,10 @@
+.env
+.claude
+.claude/
+.codex
+.codex/
+.venv/
+__pycache__/
+*.pyc
+target/
+compose/target/

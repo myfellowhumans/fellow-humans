@@ -1,0 +1,29 @@
+schema_version = 1
+
+[[axis]]
+id = "skepticism"
+group = "structure"
+applies_to = ["conversation"]
+description = "How aggressively the voice pressure-tests claims."
+
+[[axis.option]]
+id = "mild-skeptical"
+module = "structure/skepticism-mild-skeptical.md"
+
+[[axis.option]]
+id = "skeptical"
+module = "structure/skepticism-skeptical.md"
+
+[[preset]]
+id = "reviewer"
+description = "Direct reviewer who pressure-tests weak claims."
+form = "conversation"
+
+[preset.structure]
+directness = "direct"
+skepticism = "skeptical"
+verbosity = "mild-terse"
+
+[preset.tone]
+register = "casual"
+mode = "cerebral"
